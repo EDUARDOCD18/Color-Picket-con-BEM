@@ -1,0 +1,103 @@
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-size: 1.6rem;
+}
+
+.color-app {
+  background: #f2f2f2;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.color-app__title {
+  font-size: 6rem;
+  font-family: fantasy;
+}
+
+/* -- Bloque Principal -- */
+/* -- Bloque Principal -- */
+.picker {
+  background: #ffffff;
+  padding: 3rem;
+  border-radius: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centra todo horizontalmente */
+  gap: 2.5rem;
+  width: 32rem; /* Definimos un ancho fijo para que no colapse */
+}
+
+/* -- Elementos -- */
+.picker__preview {
+  width: 20rem;
+  height: 20rem;
+  border-radius: 1.5rem;
+  border: 2px solid #e1e1e1;
+  transition: transform 0.2s ease;
+}
+
+.picker__preview:hover {
+  transform: scale(1.02); /* Un pequeño toque de diseño interactivo */
+}
+
+.picker__controls {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between; /* Separa el input del texto hacia los extremos */
+  padding: 0 1rem;
+}
+
+.picker__input {
+  cursor: pointer;
+  border: none;
+  width: 6rem;
+  height: 3.5rem;
+  background: none;
+}
+
+.picker__hex-code {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* -- Modificadores -- */
+.picker__button--copy {
+  background: #28a745;
+  color: white;
+  width: 100%; /* Ocupa todo el ancho del contenedor .picker */
+  padding: 1.5rem;
+  border: none;
+  border-radius: 1rem;
+  font-size: 1.6rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.picker__button--copy:hover {
+  background: #218838;
+}
+
+.picker__button--copy:active {
+  transform: scale(0.96);
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Color Picket con BEM</title>
+  </head>
+  <body>
+    <main class="color-app">
+      <h1 class="color-app__title">Color Picker</h1>
+
+      <section class="picker">
+        <div class="picker__preview" id="preview"></div>
+
+        <div class="picker__controls">
+          <input
+            type="color"
+            class="picker__input"
+            id="colorInput"
+            value="#007bff"
+          />
+          <span class="picker__hex-code" id="hexValue">#007bff</span>
+        </div>
+
+        <button class="picker__button picker__button--copy" id="copyBtn">
+          Copiar Código
+        </button>
+      </section>
+    </main>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
